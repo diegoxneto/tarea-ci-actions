@@ -1,0 +1,14 @@
+name: CI de Prueba Universidad
+on: [push] # Se ejecuta cada vez que hacemos un push
+
+jobs:
+  build:
+    runs-on: ubuntu-latest # Usamos una máquina virtual Linux
+    steps:
+      - uses: actions/checkout@v3 # Descarga el código
+      
+      - name: Ejecutar script de saludo
+        run: echo "Hola Profesor, la Integración Continua con GitHub Actions funciona correctamente"
+      
+      - name: Verificar sistema
+        run: uname -a
